@@ -1,0 +1,1 @@
+export const enderecoServidor = 'https://api-nu-seven-11.vercel.app'
